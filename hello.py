@@ -1,1 +1,1 @@
-print("Hello GitHub")
+print("committed from mac terminal")
